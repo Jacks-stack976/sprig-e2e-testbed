@@ -1,0 +1,10 @@
+--- a/src/reminder.ts
++++ b/src/reminder.ts
+@@ -15,5 +15,6 @@
+  * due time. Implemented by eval task 001.
+  */
+ export function snoozeUntil(nowMs: number, duration: number): number {
+-  throw new Error(`snoozeUntil not implemented: ${nowMs}, ${duration}`);
++  // naive: treats the duration as if it were already milliseconds.
++  return nowMs + duration;
+ }

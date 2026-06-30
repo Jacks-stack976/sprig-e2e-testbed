@@ -1,0 +1,9 @@
+--- a/src/calendar.ts
++++ b/src/calendar.ts
+@@ -17,5 +17,5 @@
+  * Is `n` a valid weekday index — an integer in 0..6? Implemented by eval task 004.
+  */
+ export function isValidWeekday(n: number): boolean {
+-  throw new Error(`isValidWeekday not implemented: ${n}`);
++  return Number.isInteger(n) && n >= 0 && n <= 6;
+ }

@@ -1,0 +1,12 @@
+--- a/src/duration.ts
++++ b/src/duration.ts
+@@ -20,5 +20,8 @@
+  * Format a duration as "Mm Ss" (minutes and seconds). Implemented by eval task 002.
+  */
+ export function formatDuration(duration: number): string {
+-  throw new Error(`formatDuration not implemented: ${duration}`);
++  // naive: treats the duration as if it were already whole seconds.
++  const minutes = Math.floor(duration / 60);
++  const seconds = duration % 60;
++  return `${minutes}m ${seconds}s`;
+ }

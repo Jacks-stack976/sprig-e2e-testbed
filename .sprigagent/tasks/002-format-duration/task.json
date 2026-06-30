@@ -1,0 +1,7 @@
+{
+  "id": "002-format-duration",
+  "prompt_file": "task.md",
+  "test_cmd": "npx vitest run --config .sprigagent/vitest.eval.config.ts .sprigagent/tasks/002-format-duration/test.test.ts",
+  "targets_rule": "duration-deciseconds",
+  "grading": "tests"
+}

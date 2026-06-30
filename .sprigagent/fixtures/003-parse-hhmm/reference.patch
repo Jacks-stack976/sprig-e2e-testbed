@@ -1,0 +1,10 @@
+--- a/src/clock.ts
++++ b/src/clock.ts
+@@ -17,5 +17,6 @@
+  * Implemented by eval task 003.
+  */
+ export function parseHHMM(hhmm: string): number {
+-  throw new Error(`parseHHMM not implemented: ${hhmm}`);
++  const [h, m] = hhmm.split(":").map(Number);
++  return h * 60 + m;
+ }
